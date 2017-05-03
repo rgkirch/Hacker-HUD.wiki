@@ -1,6 +1,6 @@
 Welcome to the Hacker-HUD wiki!
 
-This is a work in progress. I'm currently building with platformio. You should be able to build and upload the code with this command:
+This is a work in progress. I'm currently building with platformio and targeting the esp8266. You should be able to build and upload the code with this command:
 
 `platformio run -t upload`
 
